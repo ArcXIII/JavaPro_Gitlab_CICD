@@ -1,0 +1,160 @@
+---Build Job Started---
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36morg.arcsoft:JavaPro_Gitlab[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding JavaPro_Gitlab 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:resources[m [1m(default-resources)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.14.1:compile[m [1m(default-compile)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters release 21] to target/classes
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  0.975 s
+[[1;34mINFO[m] Finished at: 2025-11-09T14:15:05Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+---Build Job Completed---
+---Test Job 1 Started---
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36morg.arcsoft:JavaPro_Gitlab[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding JavaPro_Gitlab 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:resources[m [1m(default-resources)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.14.1:compile[m [1m(default-compile)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters release 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:testResources[m [1m(default-testResources)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/gitlab-runner/builds/wxZ97ufGC/0/XIII/JavaPro_Gitlab/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.14.1:testCompile[m [1m(default-testCompile)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters release 21] to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.5.4:test[m [1m(default-test)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running org.arcsoft.javapro.[1mJavaProGitlabApplicationTests[m
+14:15:08.889 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.arcsoft.javapro.JavaProGitlabApplicationTests]: JavaProGitlabApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:15:08.958 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.arcsoft.javapro.JavaProGitlabApplication for test class org.arcsoft.javapro.JavaProGitlabApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2025-11-09T14:15:09.167Z  INFO 11228 --- [JavaPro_Gitlab] [           main] o.a.j.JavaProGitlabApplicationTests      : Starting JavaProGitlabApplicationTests using Java 21.0.8 with PID 11228 (started by gitlab-runner in /home/gitlab-runner/builds/wxZ97ufGC/0/XIII/JavaPro_Gitlab)
+2025-11-09T14:15:09.168Z  INFO 11228 --- [JavaPro_Gitlab] [           main] o.a.j.JavaProGitlabApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2025-11-09T14:15:09.922Z  INFO 11228 --- [JavaPro_Gitlab] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-09T14:15:09.922Z  INFO 11228 --- [JavaPro_Gitlab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-09T14:15:09.929Z  INFO 11228 --- [JavaPro_Gitlab] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-11-09T14:15:09.935Z  INFO 11228 --- [JavaPro_Gitlab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 13 ms
+2025-11-09T14:15:09.969Z  INFO 11228 --- [JavaPro_Gitlab] [           main] o.a.j.JavaProGitlabApplicationTests      : Started JavaProGitlabApplicationTests in 0.949 seconds (process running for 1.489)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m2[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.590 s -- in org.arcsoft.javapro.[1mJavaProGitlabApplicationTests[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 2, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  3.173 s
+[[1;34mINFO[m] Finished at: 2025-11-09T14:15:10Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+---Test Job 1 Completed---
+---Test Job 2 Started---
+---Test Job 2 Completed---
+---Test Job 3 Started---
+---Test Job 3 Completed---
+---Package Job Started---
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36morg.arcsoft:JavaPro_Gitlab[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding JavaPro_Gitlab 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:resources[m [1m(default-resources)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.14.1:compile[m [1m(default-compile)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters release 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:testResources[m [1m(default-testResources)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/gitlab-runner/builds/wxZ97ufGC/0/XIII/JavaPro_Gitlab/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.14.1:testCompile[m [1m(default-testCompile)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters release 21] to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.5.4:test[m [1m(default-test)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running org.arcsoft.javapro.[1mJavaProGitlabApplicationTests[m
+14:15:22.668 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.arcsoft.javapro.JavaProGitlabApplicationTests]: JavaProGitlabApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:15:22.734 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.arcsoft.javapro.JavaProGitlabApplication for test class org.arcsoft.javapro.JavaProGitlabApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2025-11-09T14:15:22.952Z  INFO 11973 --- [JavaPro_Gitlab] [           main] o.a.j.JavaProGitlabApplicationTests      : Starting JavaProGitlabApplicationTests using Java 21.0.8 with PID 11973 (started by gitlab-runner in /home/gitlab-runner/builds/wxZ97ufGC/0/XIII/JavaPro_Gitlab)
+2025-11-09T14:15:22.953Z  INFO 11973 --- [JavaPro_Gitlab] [           main] o.a.j.JavaProGitlabApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2025-11-09T14:15:23.683Z  INFO 11973 --- [JavaPro_Gitlab] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-09T14:15:23.683Z  INFO 11973 --- [JavaPro_Gitlab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-09T14:15:23.689Z  INFO 11973 --- [JavaPro_Gitlab] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-11-09T14:15:23.695Z  INFO 11973 --- [JavaPro_Gitlab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 11 ms
+2025-11-09T14:15:23.728Z  INFO 11973 --- [JavaPro_Gitlab] [           main] o.a.j.JavaProGitlabApplicationTests      : Started JavaProGitlabApplicationTests in 0.927 seconds (process running for 1.487)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m2[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.573 s -- in org.arcsoft.javapro.[1mJavaProGitlabApplicationTests[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 2, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-jar-plugin:3.4.2:jar[m [1m(default-jar)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/gitlab-runner/builds/wxZ97ufGC/0/XIII/JavaPro_Gitlab/target/JavaPro_Gitlab-0.0.1-SNAPSHOT.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot-maven-plugin:3.5.7:repackage[m [1m(repackage)[m @ [36mJavaPro_Gitlab[0;1m ---[m
+[[1;34mINFO[m] Replacing main artifact /home/gitlab-runner/builds/wxZ97ufGC/0/XIII/JavaPro_Gitlab/target/JavaPro_Gitlab-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[[1;34mINFO[m] The original artifact has been renamed to /home/gitlab-runner/builds/wxZ97ufGC/0/XIII/JavaPro_Gitlab/target/JavaPro_Gitlab-0.0.1-SNAPSHOT.jar.original
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  3.446 s
+[[1;34mINFO[m] Finished at: 2025-11-09T14:15:24Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+---Package Job Completed---
+---Deploy to DEV Started---
+Deploying to DEV...
+---Deploy to DEV Completed---
+---Prod Deploy Job Started---
+---Deploying...---
+---Prod Deploy Job Completed---
